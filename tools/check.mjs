@@ -8880,9 +8880,9 @@ require('node:module').syncBuiltinESMExports();
       ['0b626d53f9a2ff291fb21eef7d7bdfbd67c3d6bae4001994dfa37c1dc14ff9cb', 'uni|birmingham|baseline_requirement (P4b G056)'],
       ['109c66e2713c5cfb9d5948168a0eb93b1e2cf907b808c2964c5583daf790e312', 'uni|leeds|baseline_requirement (P4b G059)'],
       ['154d7726d5aa4ce41a34726e5e0bc2103e058f49be9735dba5f1e6c4c41dc7b9', 'uni|sheffield|baseline_requirement (carry-for-18)'],
-      ['46dfda85aacb774a63581408ec637e933fc4b154ee201ff1c009d431005cc9c6', 'uni|exeter|baseline_requirement (carry-for-18)'],
       ['69fdeab32d59b8eddec773831f674df3f681428466bac5c4b4e9f7fa0f279838', 'uni|bath|baseline_requirement (carry-for-18)'],
       ['6b82ded8873f668636b092c067d10e1861fd7faba5533c73f8295c1b42a50093', 'uni|glasgow|baseline_requirement (carry-for-18)'],
+      ['a1d2ddc7c1786abdebe7815dcd70a489c06e5fdaf4dab043728f37794a27478c', 'uni|exeter|baseline_requirement (carry-for-18)'],
       ['b2e15e71c940309e7e3a2f27806eccc3d5ac65ef360518fb878aed8e7fc245d7', 'uni|st-andrews|baseline_requirement (carry-for-18)'],
       ['b4c23e541d7bf8c79528dbc942071c267b5aea722fc41c5f538f92f1266f74fe', 'uni|southampton|baseline_requirement (carry-for-18)'],
     ]);
@@ -8910,7 +8910,37 @@ require('node:module').syncBuiltinESMExports();
     try {
       const skFile = 'data/i18n/sk.csv';
       const fail = (message) => { throw new Error(message); };
-      const dictionary = searchMod.readSearchEnglishDictionary(skFile, readFileSync(join(root, skFile)), fail);
+      const skBytes = readFileSync(join(root, skFile));
+      const dictionary = searchMod.readSearchEnglishDictionary(skFile, skBytes, fail);
+      const exeter = heldWhole.find((row) =>
+        heldKeys.get(`${row.field}\u0000${i18n.normaliseEnglish(row.en)}`).has('uni|exeter|baseline_requirement (carry-for-18)'));
+      const exeterKey = `${exeter.field}\u0000${i18n.normaliseEnglish(exeter.en)}`;
+      check('#19 Exeter remains a historic key outside the search-English list',
+        dictionary.older.has(exeterKey) && dictionary.olderL2B1.has(exeterKey)
+          && !i18n.SEARCH_ENGLISH_KEYS.some(([field, en]) => `${field}\u0000${i18n.normaliseEnglish(en)}` === exeterKey));
+      check('#19 Exeter Slovak keeps the Psychology and Physics requirements in scope',
+        exeter.sk.includes('Psychology vyžaduje HL6') && exeter.sk.includes('36/666-32/655 pre BSc Physics'));
+      check('#19 Exeter Slovak uses student-facing wording for the revised Home fee',
+        !/tuition_eu|tuition_noneu|zverejnený štandardný poplatok Home/.test(exeter.sk));
+
+      // Keep the exact pre-repair cell here so this rollback test also runs
+      // in shallow checkouts.
+      const oldExeterSk = "Ponuky pre IB na nástup v roku 2027 sú zverejnené pre každý program ako celkový počet bodov s kombináciou známok na Higher Level: 38/766 pre BMBS Medicine (HL 6 z Chemistry a HL 6 z Biology, plus UCAT alebo GAMSAT); 38/766-36/666 pre BSc Economics a BSc Economics and Finance (HL5 alebo SL6 z Mathematics AA alebo AI; Maths Studies sa neuznáva); 36/666 pre LLB Law a BSc Psychology (HL6 z prírodovedného predmetu); 36/666-34/665 pre BSc Computer Science (HL5 Mathematics AA alebo AI), BSc Mathematics a BSc Mathematics with Economics (HL6 Mathematics len AA), BSc Geography (HL5 z prírodovedného predmetu), BSc Physics (36/666-32/655; HL6 Mathematics AA a HL5 Physics, alebo HL5 Mathematics AA a HL6 Physics); 34/665-32/655 pre MEng Mechanical Engineering a MEng Renewable Energy Engineering (HL5 Mathematics AA alebo AI plus HL5 z ďalšieho prírodovedného predmetu); 34/665 pre BA Politics, BA International Relations, BA History, BA English (HL5 z uznávaného humanitného alebo spoločenskovedného predmetu) a BSc programy Business School (Business and Management, Marketing and Management, Accounting and Finance; GCSE B/5 Mathematics alebo cesta cez A-Level Maths); 34/665-32/655 pre BSc Environmental Science a BSc Exercise and Sport Sciences (HL5 z prírodovedného predmetu); 32/655 pre BSc Biological Sciences (HL5 Biology plus HL5 z ďalšieho prírodovedného predmetu), BSc Biomedical Sciences (HL5 Biology plus HL5 z ďalšieho uznávaného prírodovedného predmetu), BSc Neuroscience (HL5 z dvoch prírodovedných predmetov), BSc Zoology, BSc Marine Biology (HL5 z prírodovedného predmetu), BSc/BA Classics a BA Film & Television Studies; 32/655-30/555 pre BA/BSc Sociology, BSc Criminology, BA Archaeology a BA Modern Languages (jazyková požiadavka závisí od zvolenej úrovne jazyka). Na všetky programy treba GCSE English Language so známkou C/4; niektoré prírodovedné a obchodné programy vyžadujú aj GCSE Mathematics so známkou B/5 alebo 6 (ak ti chýba jedna známka, môže prichádzať do úvahy cesta cez Maths Transition Course). Kontextové ponuky sú zvyčajne o 2-4 body nižšie, na stránkach programov uvedené ako príklad podľa nástupu v roku 2022. tuition_eu je zverejnený štandardný poplatok Home v Exeteri na 2027/28 £10,050 (\"it is the University of Exeter's intention to charge the revised standard tuition fee of £10,050 per year... for each year of your studies\"; BMBS Medicine prvý až štvrtý ročník za štandardný poplatok, piaty ročník hradí NHS za predpokladu súčasných pravidiel financovania). tuition_noneu je zverejnený medzinárodný poplatok na 2027/28 uvedený na stránkach programov: £25,700 Arts, Humanities and Social Sciences (vrátane Law) a Accounting, Finance, Business & Management, Economics a Marketing; £31,500 Computer Science, Earth and Environmental Sciences, Ecology and Conservation, Engineering, Geology, Geography, Mathematics and Statistics, Medical Imaging, Natural Sciences, Neuroscience, Nursing, Physics, Sport and Health Sciences; £32,150 Biosciences, Biomedical Sciences, Psychology; £49,300 BMBS Medicine (stránka Exeter o poplatkoch na 2027; poplatky sa \"expected to increase modestly in line with Consumer Price Index... in each year of study\").";
+      const quoted = (text) => `"${text.replaceAll('"', '""')}"`;
+      const repairedCell = Buffer.from(quoted(exeter.sk));
+      const cellStart = skBytes.indexOf(repairedCell);
+      if (cellStart === -1) throw new Error('cannot find the shipped Exeter Slovak cell');
+      const tampered = Buffer.from(skBytes);
+      tampered[cellStart + 1] ^= 1;
+      const rolledBack = Buffer.concat([
+        skBytes.subarray(0, cellStart), Buffer.from(quoted(oldExeterSk)), skBytes.subarray(cellStart + repairedCell.length),
+      ]);
+      for (const [label, bytes] of [['one changed byte inside the repaired row', tampered], ['the old row restored', rolledBack]]) {
+        let message = '';
+        try { searchMod.readSearchEnglishDictionary(skFile, bytes, fail); }
+        catch (error) { message = error.message; }
+        check(`#19 search dictionary rejects ${label}`, /unchanged 2379d5d byte prefix/.test(message), message);
+      }
       equal('shipped sk.csv keeps both the 1,082-row and the 1,198-row base byte prefixes', dictionary.hasL2B1Prefix, true);
       equal(guard, searchMod.searchEnglishProblems(i18n.SEARCH_ENGLISH_KEYS, {
         ...dictionary, heldKeys, liveKeys, leaves: wholeCellLeaves(programmes, { progRaw, uniRaw }),
