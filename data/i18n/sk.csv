@@ -1320,3 +1320,68 @@ english_requirement,Proof of English skills required (e.g. an internationally va
 english_requirement,Proof of English; exemptions for graduates of English-language programmes and native speakers,Doklad o angličtine; výnimky pre absolventov programov v angličtine a pre rodených hovoriacich,AI-DRAFT
 english_requirement,"Taught fully in English; specific undergraduate English certificate requirements to be published soon (master benchmark: TOEFL iBT 90, IELTS 6.5, Cambridge C1)","Výučba úplne v angličtine; konkrétne požiadavky na certifikát z angličtiny pre bakalárske štúdium budú čoskoro zverejnené (orientačná úroveň pre magisterské štúdium: TOEFL iBT 90, IELTS 6.5, Cambridge C1)",AI-DRAFT
 english_requirement,The programme requires English at CEFR B1; it accepts an English-medium school-leaving qualification if your school confirms it. The general admissions guidance lists an IB Diploma (anglophone section) from an anglophone school.,"Program vyžaduje angličtinu na úrovni CEFR B1; uznáva doklad o ukončení strednej školy s angličtinou ako vyučovacím jazykom, ak to tvoja škola potvrdí. Všeobecné pokyny k prijímaniu uvádzajú IB diplom (anglofónna sekcia) z anglofónnej školy.",AI-DRAFT
+ib_subjects,"Maths 3c: any IB maths course (AI SL needs a 4, the others a 3) · Social studies: met by the IB Diploma itself","Matematika 3c: ľubovoľný IB kurz matematiky (pri AI SL potrebuješ 4, pri ostatných 3) · Spoločenské vedy: splnené samotným IB diplomom",AI-DRAFT
+ib_subjects,Maths SL 4 or HL 3,Matematika SL 4 alebo HL 3,AI-DRAFT
+other_requirements,"Application fee €50 (e-application, no entrance exam) or €60 (with entrance exam), AR 2027/28 rector's directive. Slovak maturita certificate may be handed in up to enrolment day.","Poplatok za prihlášku €50 (elektronická prihláška, bez prijímacej skúšky) alebo €60 (s prijímacou skúškou), smernica rektora pre ak. rok 2027/28. Slovenské maturitné vysvedčenie môžeš odovzdať až do dňa zápisu.",AI-DRAFT
+other_requirements,Entrance test only if registrations exceed the places,"Prijímací test len vtedy, ak počet registrácií prekročí počet miest",AI-DRAFT
+other_requirements,none was held in 2026,v roku 2026 sa nekonal,AI-DRAFT
+ib_subjects,IB Diploma: 35 points,IB diplom: 35 bodov,AI-DRAFT
+ib_subjects,"IB standard entry requirements 34 (6,5,5).","Štandardné vstupné požiadavky pre IB 34 (6,5,5).",AI-DRAFT
+ib_subjects,"Maths 3c: any IB maths course (AI SL needs a 4, the others a 3)","Matematika 3c: ľubovoľný IB kurz matematiky (pri AI SL potrebuješ 4, pri ostatných 3)",AI-DRAFT
+ib_subjects,"Maths SL 6 or HL 3; HL 5 in Biology, Chemistry or Physics; a language other than English at SL 4 or HL 3","Matematika SL 6 alebo HL 3; HL 5 z biológie, chémie alebo fyziky; iný jazyk než angličtina na SL 4 alebo HL 3",AI-DRAFT
+ib_subjects,"Maths SL 6 or HL 4; one of Physics, Chemistry, Biology or Computer Science at SL 6 or HL 5","Matematika SL 6 alebo HL 4; jeden z predmetov fyzika, chémia, biológia alebo informatika na SL 6 alebo HL 5",AI-DRAFT
+ib_subjects,No additional subject requirement listed.,Žiadna ďalšia predmetová požiadavka nie je uvedená.,AI-DRAFT
+ib_subjects,Social studies: met by the IB Diploma itself,Spoločenské vedy: splnené samotným IB diplomom,AI-DRAFT
+other_requirements,German A2 required by end of 2nd semester (free courses available at THWS),Nemčina A2 sa vyžaduje do konca 2. semestra (na THWS sú k dispozícii bezplatné kurzy),AI-DRAFT
+other_requirements,Numerus fixus,Numerus fixus,AI-DRAFT
+other_requirements,Own laptop required,Vyžaduje sa vlastný notebook,AI-DRAFT
+ib_subjects,"Maths AA or AI, SL or HL","Matematika AA alebo AI, SL alebo HL",AI-DRAFT
+ib_subjects,Maths: any IB maths course,Matematika: ľubovoľný IB kurz matematiky,AI-DRAFT
+ib_subjects,Only Maths is named; no other IB subject is named,Menovaná je len matematika; žiadny iný IB predmet menovaný nie je,AI-DRAFT
+ib_subjects,"Standard entry grades: 36 (HL 6,6,5). Minimum entry grades: 36 (HL 6,5,5).","Štandardné vstupné známky: 36 (HL 6,6,5). Minimálne vstupné známky: 36 (HL 6,5,5).",AI-DRAFT
+other_requirements,3 credits of Italian needed to graduate (waived with B1 Italian),Na ukončenie štúdia potrebuješ 3 kredity z taliančiny (odpúšťajú sa s taliančinou B1),AI-DRAFT
+other_requirements,Prior registration on hochschulstart.de (BID and BAN required for DoSV),Predchádzajúca registrácia na hochschulstart.de (pre DoSV sa vyžaduje BID a BAN),AI-DRAFT
+other_requirements,Study Choice Check,Study Choice Check (overenie voľby štúdia),AI-DRAFT
+other_requirements,TARA,TARA,AI-DRAFT
+ib_subjects,16 points from best three HL subjects,16 bodov z troch najlepších predmetov na HL,AI-DRAFT
+ib_subjects,HL Grade 5 in Mathematics,Známka 5 z matematiky na HL,AI-DRAFT
+ib_subjects,"IB Diploma: International Baccalaureate Diploma with a minimum of 30 points overall, including 5,5,5 from three Higher Level subjects.","IB diplom: International Baccalaureate Diploma s celkovo minimálne 30 bodmi vrátane 5,5,5 z troch predmetov na Higher Level.",AI-DRAFT
+ib_subjects,"IB Standard Entry Requirements 36 (6,6,5 HL) – 32 (6,5,5 HL).","Štandardné vstupné požiadavky pre IB 36 (6,6,5 HL) – 32 (6,5,5 HL).",AI-DRAFT
+ib_subjects,Mathematics Analysis & Approaches HL + Physics HL required.,Matematika Analysis & Approaches HL + fyzika HL sa vyžadujú.,AI-DRAFT
+ib_subjects,Mathematics Analysis & Approaches HL required. No Physics or Chemistry needed.,Vyžaduje sa matematika Analysis & Approaches HL. Fyziku ani chémiu nepotrebuješ.,AI-DRAFT
+ib_subjects,Mathematics HL5,Matematika HL5,AI-DRAFT
+ib_subjects,Maths AA HL and Physics HL,Matematika AA HL a fyzika HL,AI-DRAFT
+ib_subjects,Secondary school diploma comparable to Dutch VWO diploma required for this 3-year fast-track programme; full IB Diploma accepted.,Pre tento 3-ročný zrýchlený program sa vyžaduje stredoškolský diplom porovnateľný s holandským diplomom VWO; úplný IB diplom sa uznáva.,AI-DRAFT
+ib_subjects,"Standard entry grades: 38 (HL 6,6,6). Minimum entry grades: 36 (HL 6,5,5).","Štandardné vstupné známky: 38 (HL 6,6,6). Minimálne vstupné známky: 36 (HL 6,5,5).",AI-DRAFT
+other_requirements,Limited access: places assigned by ranking,Obmedzený počet miest: prideľujú sa podľa poradia,AI-DRAFT
+other_requirements,Mandatory Intake (study choice check) consisting of an online questionnaire and possible online interview,"Povinný Intake (overenie voľby štúdia), ktorý tvorí online dotazník a prípadne online pohovor",AI-DRAFT
+other_requirements,Mathematics qualification must have been achieved no more than two academic years prior to entry,Kvalifikáciu z matematiky musíš získať najviac dva akademické roky pred nástupom,AI-DRAFT
+other_requirements,no admissions test,bez prijímacieho testu,AI-DRAFT
+other_requirements,Satisfactory grade in secondary school mathematics,Uspokojivá známka z matematiky na strednej škole,AI-DRAFT
+other_requirements,Six-year degree,Šesťročné štúdium,AI-DRAFT
+other_requirements,SL English at 5 required,Vyžaduje sa angličtina na SL so známkou 5,AI-DRAFT
+other_requirements,Slovak B1 required,Vyžaduje sa slovenčina B1,AI-DRAFT
+ib_subjects,"36 points overall with 6,6,6 in Higher Level subjects","36 bodov celkovo so známkami 6,6,6 z predmetov na Higher Level",AI-DRAFT
+ib_subjects,Any IB Mathematics subject is accepted.,Uznáva sa ľubovoľný predmet z matematiky v IB.,AI-DRAFT
+ib_subjects,from 43 points with 777 at HL to 34 points with 665 at HL; HL must include Mathematics (Analysis and approaches only) at 6,od 43 bodov so známkami 777 na HL po 34 bodov so známkami 665 na HL; HL musí zahŕňať matematiku (len Analysis and approaches) so známkou 6,AI-DRAFT
+ib_subjects,"IB Diploma: International Baccalaureate Diploma with a minimum of 32 points overall, including 6,5,5 from three Higher Level subjects.","IB diplom: International Baccalaureate Diploma s celkovo minimálne 32 bodmi vrátane 6,5,5 z troch predmetov na Higher Level.",AI-DRAFT
+ib_subjects,IB Mathematics HL — Analysis & Approaches HL.,IB matematika HL — Analysis & Approaches HL.,AI-DRAFT
+ib_subjects,"IB standard entry requirements BEng : 34 (6,5,5). MEng : 38 (6,6,6).","Štandardné vstupné požiadavky pre IB BEng : 34 (6,5,5). MEng : 38 (6,6,6).",AI-DRAFT
+ib_subjects,Maths HL 5,Matematika HL 5,AI-DRAFT
+ib_subjects,"Maths SL 4 or HL 3; a language other than English at SL 4 or HL 3; Biology, Chemistry or Physics at SL 4 or HL 3","Matematika SL 4 alebo HL 3; iný jazyk než angličtina na SL 4 alebo HL 3; biológia, chémia alebo fyzika na SL 4 alebo HL 3",AI-DRAFT
+ib_subjects,"Maths SL 4 or HL 3; Physics, Chemistry or Biology at SL 4 or HL 3","Matematika SL 4 alebo HL 3; fyzika, chémia alebo biológia na SL 4 alebo HL 3",AI-DRAFT
+ib_subjects,No subject beyond Irish and English. Irish is waived if you were born and live outside Ireland,"Žiadny predmet nad rámec írčiny a angličtiny. Írčina sa odpúšťa, ak si sa narodil/a a žiješ mimo Írska",AI-DRAFT
+ib_subjects,No subject required (Maths AA SL/HL 4 or AI HL 4 highly recommended),Žiadny predmet sa nevyžaduje (dôrazne sa odporúča matematika AA SL/HL 4 alebo AI HL 4),AI-DRAFT
+other_requirements,20 places.,20 miest.,AI-DRAFT
+other_requirements,2026/27: Application fee €70,2026/27: Poplatok za prihlášku €70,AI-DRAFT
+other_requirements,210 ECTS,210 ECTS,AI-DRAFT
+other_requirements,Additional requirements: HL English and HL Humanities subject.,Ďalšie požiadavky: angličtina HL a humanitný predmet na HL.,AI-DRAFT
+other_requirements,Applicants without a Czech- or Slovak-language school-leaving exam must document Czech at B2.,Uchádzači bez maturitnej skúšky v češtine alebo slovenčine musia doložiť češtinu na úrovni B2.,AI-DRAFT
+other_requirements,Application fee €32,Poplatok za prihlášku €32,AI-DRAFT
+other_requirements,Application fee 90 € (bank transfer only),Poplatok za prihlášku 90 € (len bankovým prevodom),AI-DRAFT
+other_requirements,Audition,Konkurz (audition),AI-DRAFT
+other_requirements,English B-level (210 hours),Angličtina B-level (210 hodín),AI-DRAFT
+other_requirements,HPAT admission test,Prijímací test HPAT,AI-DRAFT
+other_requirements,Mathematics A-level (375 hours),Matematika A-level (375 hodín),AI-DRAFT
+other_requirements,Rolling admission: online group interview (pass/fail),Priebežné prijímanie: online skupinový pohovor (vyhovel/nevyhovel),AI-DRAFT
+other_requirements,Sports entrance test (Sporteingangsprüfung),Športová prijímacia skúška (Sporteingangsprüfung),AI-DRAFT
