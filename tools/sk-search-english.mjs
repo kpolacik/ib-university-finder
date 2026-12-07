@@ -43,22 +43,26 @@ import {
 
 const BLOCK = /(\/\/ BEGIN SEARCH_ENGLISH[^\n]*\n)export const SEARCH_ENGLISH_VERSION = (\d+);\nexport const SEARCH_ENGLISH_KEYS = \[\n([\s\S]*?)\];\n(\/\/ END SEARCH_ENGLISH\n)/;
 const pairKey = (field, en) => `${field}\u0000${en}`;
+// Issue #19 repairs one historic Exeter row without changing its key. Pin the
+// repaired raw prefixes at the same row cutoffs as the original files.
+// 2379d5d SHA-256: 77aa522e2a97253e3673591bd830ea0effb8de1e0f8cdd87e3485d4ebb4ca893
+// ec30f31 SHA-256: 49c5a04acc024afa6f78167da7937f69dd8592e5efda20ac2c5feacad22ecf52
 const BASE_SK_ROWS = 1082;
-export const BASE_SK_BYTES = 413339;
-const BASE_SK_SHA256 = '77aa522e2a97253e3673591bd830ea0effb8de1e0f8cdd87e3485d4ebb4ca893';
+export const BASE_SK_BYTES = 413299;
+const BASE_SK_SHA256 = '46f920a11ee5d8dadaec92ef13d77e85e9dde9026ba052238acee402eede882a';
 // Layer 2B-1 base: sk.csv at ec30f31 (1,198 rows, the 116 Layer 2A rows
 // included). English requirement entries need it, so a historic row can never
 // become a new search member; Layer 2A entries keep needing only the 1,082 rows.
 const L2B1_BASE_SK_ROWS = 1198;
-export const L2B1_BASE_SK_BYTES = 458303;
-export const L2B1_BASE_SK_SHA256 = '49c5a04acc024afa6f78167da7937f69dd8592e5efda20ac2c5feacad22ecf52';
+export const L2B1_BASE_SK_BYTES = 458263;
+export const L2B1_BASE_SK_SHA256 = '6db16563f7d8c3171af97fdbbb1e909dccf6d7ab627954c71f09e30bd6f723cd';
 
 export function readSearchEnglishDictionary(file, bytes, fail) {
   const dictionary = readTranslationDictionary(file, bytes.toString('utf8'), fail);
-  // Use the exact base file at 2379d5d so edits, reordering, and duplicated
+  // Pin the historic prefix so edits, reordering, and duplicated
   // keys cannot turn historical translations into new search members.
   const sha = (n) => createHash('sha256').update(bytes.subarray(0, n)).digest('hex');
-  if (sha(BASE_SK_BYTES) !== BASE_SK_SHA256) fail(`${file}: the original ${BASE_SK_ROWS} rows must match the unchanged 2379d5d byte prefix`);
+  if (sha(BASE_SK_BYTES) !== BASE_SK_SHA256) fail(`${file}: the original ${BASE_SK_ROWS} rows must match the unchanged 2379d5d byte prefix (with the #19 Exeter row repair)`);
   const keys = [...dictionary.keys()];
   return {
     dictionary,
